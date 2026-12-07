@@ -1,19 +1,19 @@
 class Codeclip < Formula
   desc "Turn code into narrated videos"
   homepage "https://trycodeclip.com"
-  version "0.1.15"
+  version "0.1.16"
   license "MIT"
 
   depends_on arch: :arm64
 
   on_macos do
-    url "https://github.com/sidhantchadda/homebrew-codeclip/releases/download/v0.1.15/codeclip-macos-arm64.tar.gz"
-    sha256 "1d77078ec433cad828366297b4ba2c0cbbed556c97ff0fa6efac4cc07ccae37c"
+    url "https://github.com/sidhantchadda/homebrew-codeclip/releases/download/v0.1.16/codeclip-macos-arm64.tar.gz"
+    sha256 "5468895a8c1fd97c7d05b20b62d88f0bdf8a1903a3656eb7ca9aa9d3566a30ad"
   end
 
   on_linux do
-    url "https://github.com/sidhantchadda/homebrew-codeclip/releases/download/v0.1.15/codeclip-linux-arm64.tar.gz"
-    sha256 "6f013aa5a6e90f4630fd60bc32401f960890d10b7169878e14afea6541b40c68"
+    url "https://github.com/sidhantchadda/homebrew-codeclip/releases/download/v0.1.16/codeclip-linux-arm64.tar.gz"
+    sha256 "ae02272a7b1f5a4ce944a5d22d168e0e7be4605b1f54b77404b422293c56c2ed"
   end
 
   def install
